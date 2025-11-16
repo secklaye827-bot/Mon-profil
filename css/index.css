@@ -1,0 +1,16 @@
+h1 {
+    color: black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+body {
+    text-align: center;
+    color: black;
+    background-color: aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul nav li {
+    color: black;
+    display: inline;
+    margin: 0 15px;
+}
